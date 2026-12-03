@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track · E-Queue Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="track">
+<header class="site"><div class="container head-inner">
+  <a class="brand" href="index.html"><span class="logo" data-icon="cap" data-size="32"></span><span><span class="brand-title">E-Queue Portal</span><span class="brand-sub">Student Services Office</span></span></a>
+  <nav aria-label="Main"><a href="index.html" data-nav="index">Join Queue</a><a href="track.html" data-nav="track">Track</a><a href="staff.html" data-nav="staff">Staff Login</a></nav>
+</div></header>
+<main><div class="page"><div class="container narrow">
+  <form id="trackForm" class="track-bar" autocomplete="off">
+    <input id="tid" placeholder="e.g. SAM/2026/093" aria-label="Tracking ID" required maxlength="30">
+    <button class="btn btn-primary" type="submit">Track</button>
+  </form>
+  <div id="error" class="alert hidden" role="alert"></div>
+  <div id="result" class="hidden">
+    <section class="card flush">
+      <div class="id-banner">
+        <div><div class="eyebrow">Tracking ID</div><div class="big-id" id="rId"></div></div>
+        <button class="btn btn-light" id="copyBtn" type="button"><span data-icon="copy" data-size="18"></span>Copy</button>
+      </div>
+      <div class="card-body">
+        <div class="field-label">Name</div><p class="field-value" id="rName"></p>
+        <div class="field-label">ID number</div><p class="field-value" id="rMatric"></p>
+        <div class="field-label">Status</div><div id="rStatus" style="margin-top:.3rem"></div>
+        <div class="pos-grid hidden" id="rGrid"><div><b id="rPos"></b><span>Your position</span></div><div><b id="rWait"></b><span>Estimated wait</span></div></div>
+        <div class="status-note" id="rNote"></div>
+        <button type="button" class="link-btn hidden" id="notifyBtn">Turn on pop-up alerts for when you're called</button>
+      </div>
+    </section>
+    <section class="card">
+      <h2 class="card-title" style="margin-bottom:.4rem"><span data-icon="chat" data-size="26"></span>Messages with staff</h2>
+      <p class="card-sub" style="margin-top:0">Raise a ticket to reschedule, swap or make a complaint.</p>
+      <div class="chat" id="chat" aria-live="polite"></div>
+      <form id="msgForm">
+        <textarea id="msgBody" placeholder="Type your message to staff..." maxlength="500" aria-label="Message to staff"></textarea>
+        <button class="btn btn-primary" id="msgBtn" type="submit" style="margin-top:1rem">Send message</button>
+      </form>
+    </section>
+  </div>
+</div></div></main>
+<footer class="site">&copy; 2026 Student Services Office &middot; Digital Queue Management System</footer>
+<script src="assets/app.js"></script><script src="assets/track.js"></script>
+</body></html>
