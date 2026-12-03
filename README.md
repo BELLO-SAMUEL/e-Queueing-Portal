@@ -19,9 +19,9 @@ Skip the physical line. Students can register for a digital queue ticket, track 
   <img src="./screenshot/screenshot3.png" alt="E-Queue Portal Preview" width="320" />
 </p>
 
-* [Join Queue & Digital Registration](https://bello-samuel.github.io/e-Queueing-Portal/)
-* [Track Position & Messages with Staff](https://bello-samuel.github.io/e-Queueing-Portal/track.html)
-* [Staff Queue Management Dashboard](https://bello-samuel.github.io/e-Queueing-Portal/staff.html)
+* [Join Queue & Digital Registration](https://github.com/BELLO-SAMUEL/e-Queueing-Portal)
+* [Track Position & Messages with Staff](https://github.com/BELLO-SAMUEL/e-Queueing-Portal/track.html)
+* [Staff Queue Management Dashboard](https://github.com/BELLO-SAMUEL/e-Queueing-Portal/staff.html)
 
 ---
 ### Join Queue & Digital Registration
